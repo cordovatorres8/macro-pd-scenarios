@@ -1,0 +1,4 @@
+,coeficiente,error_ols,error_hac,t,p_valor,signo_esperado,signo_ok
+const,-4.698564,0.143670,0.184444,-25.474229,0.000000,,
+pbi,-0.093928,0.006672,0.005409,-17.364975,0.000000,negativo,sí
+desempleo,0.168970,0.018523,0.025520,6.621147,0.000000,positivo,sí
